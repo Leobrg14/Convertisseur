@@ -1,0 +1,235 @@
+/* Base générale */
+body {
+background: white url("fond.jpg") no-repeat center;
+	background-size: cover;
+	background-size: 400% 400%;
+	-moz-background-size: 400% 400%;
+	-o-background-size: 400% 400%;     
+	-webkit-background-size: 100% 100%;
+  background-attachment: fixed;
+}
+
+/* Contenu principal */
+.contenu {
+    background-color: white;
+    width: 60%;
+    margin: 40px auto;
+    padding: 100px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Textes */
+p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+ul {
+    width: 70%;
+    margin: 20px auto;
+}
+
+li {
+    line-height: 1.6;
+}
+
+/* Titres */
+h1 {
+    color: black;
+    text-align: center;
+    margin-bottom: 25px;
+    
+}
+
+h2 {
+    text-align: center;
+    font-style: italic;
+    color: #700000;
+    margin-top: 30px;
+}
+
+/* Formulaire */
+form {
+    text-align: center;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 200px;
+    padding: 6px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Boutons convertir*/
+input[type="button"],
+.styled {
+    background-color: #cc1f1f;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+input[type="button"]:hover,
+.styled:hover {
+    background-color: #8a0000;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.accueil {
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.accueil-centre {
+    text-align: center;
+}
+
+.accueil-centre h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+/* Bouton accès */
+.btn-acces {
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.btn-acces:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Auteurs */
+.auteurs {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 14px;
+    color: white;
+    font-style: italic;
+}
+
+/* Bouton "Ne pas cliquer" */
+.btn-danger {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: #db2020;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+.image-projet img {
+    width: 300px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Bouton retour */
+.btn-retour {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    background-color: #a29f9f;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.btn-effacer {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 25px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+/* Bouton nous */
+.btn-nous {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #db2020;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+h2 {
+    text-align: center;
+    font-style: italic;
+    color: #700000;
+    margin-top: 30px;
+}
+/* ===== Page Nous ===== */
+
+.titre-centre {
+    text-align: center;
+}
+
+.sous-titre {
+    text-align: center;
+    font-weight: normal;
+}
+
+.bloc-nous {
+    max-width: 800px;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.lien-image {
+    color: #1a73e8;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* Bouton fuyant */
+.btn-fuyant {
+    position: fixed;
+    top: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+

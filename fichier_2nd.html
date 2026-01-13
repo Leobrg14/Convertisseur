@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"></meta>
+	<link href="style.css" rel="stylesheet"></link>
+	<title>Convertisseur</title>
+</head>
+<div class="contenu">
+    <a href="Index.html" class="btn-retour">Retour à l’accueil</a>
+
+    <h1>Convertisseur de nombres</h1>
+
+    <p>
+        <strong>
+            Attention : Remplir une seule case !!!
+        </strong>
+    </p>
+
+    <form>
+        <p>
+            <label for="decimal">Décimal :</label>
+            <input id="decimal" type="number">
+        </p>
+
+        <p>
+            <label for="hexadecimal">Hexadécimal :</label>
+            <input id="hexadecimal" type="text">
+        </p>
+
+        <p>
+            <label for="binaire">Binaire :</label>
+            <input id="binaire" type="text">
+        </p>
+
+        <input class="styled" type="button" value="Convertir" onclick="conversion()">
+    </form>
+<button type="button" class="btn-effacer" onclick="effacer()">Effacer</button>
+</div>
+
+
+<script src="script.js"></script>
